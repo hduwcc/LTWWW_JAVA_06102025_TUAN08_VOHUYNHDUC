@@ -1,0 +1,18 @@
+!table
+!version 300
+!charset WindowsLatin1
+
+Definition Table
+  Type NATIVE Charset "WindowsLatin1"
+  Fields 6
+    ID Integer ;
+    ten Char (19) Index 1 ;
+    kieu Smallint Index 2 ;
+    thuoc_tinh Smallint Index 3 ;
+    kinh_do Float ;
+    vi_do Float ;
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\MapInfo" = ""
+"\MapInfo\TableID" = "62e324b3-76a2-4655-9f7a-88976ece36e7"
+end_metadata
